@@ -35,6 +35,21 @@ body {
   letter-spacing: 0.12em;
 }
 
+.section {
+  padding-top: 2.25rem;
+  padding-bottom: 2.25rem;
+  border-top: 1px solid var(--rule);
+}
+
+.section-title {
+  margin-bottom: 1rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.9;
+  letter-spacing: 0.1em;
+}
+
 .site-footer {
   padding-top: 1.5rem;
   border-top: 1px solid var(--rule);
@@ -53,5 +68,14 @@ body {
 
   .site-name {
     font-size: 2rem;
+  }
+
+  .section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .section-title {
+    margin-bottom: 0;
   }
 }
