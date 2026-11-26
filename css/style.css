@@ -50,6 +50,19 @@ body {
   letter-spacing: 0.1em;
 }
 
+.skills dt {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.skills dd {
+  margin-bottom: 0.25rem;
+}
+
+.skills dd:last-child {
+  margin-bottom: 0;
+}
+
 .site-footer {
   padding-top: 1.5rem;
   border-top: 1px solid var(--rule);
